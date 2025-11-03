@@ -197,9 +197,9 @@ This transparency enables:
 
 ## About
 
-**Project Author:** Kallia Kleisarchaki  
+**Project Author:** Kalliopi Kleisarchaki  
 **Purpose:** Portfolio project demonstrating ML engineering and explainable AI skills  
-**Contact:** [Your LinkedIn] | [Your Email]
+**Contact:** (https://www.linkedin.com/in/kalliopi-kleisarchaki-397ba942/)
 
 ## License
 
